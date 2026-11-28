@@ -56,7 +56,6 @@ Foi utilizado
 Foi utilizado no VS Code, com index.html, style.css e script.js
 #### Por que foi utilizado
 Para dar funcionalidade ao site, com botões interativos e portabilidade para dispositivos móveis.  
-#### Resultado (ao terminar o projeto)
 
 -----------------------------
 
@@ -89,7 +88,4 @@ Google fonts
 | **Marrom Escuro / Vinho** | `#512a27` | ![#512a27](https://img.shields.io/badge/%20-512a27?style=for-the-badge) |
 
 -----------------------------
-
-### Documentação técnica
-
 
