@@ -8,7 +8,7 @@ Nosso objetivo é aprender a desenvolver projetos de Front-end por meio da colab
 ## Tema do Projeto
 Alimentos e receitas saudáveis.
 
-## Nome
+## Nome do Projeto
 **Green Bite**
 
 -----------------------------
@@ -65,8 +65,11 @@ Para dar funcionalidade ao site, com botões interativos e portabilidade para di
 ### Instrumento visual
 -- ![Coolors](https://img.shields.io/badge/Coolors-0066FF?style=for-the-badge)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
 ### Identidade visual
-Foram utilizadas bastantes imagens de elementos naturais, de acordo com o tema de alimentação saudável. 
+Foram utilizadas bastantes imagens de alimentos com igrediantes naturais, de acordo com o tema de alimentação saudável. 
+
 ### Logo
 <img width="398" height="154" alt="logo-Photoroom" src="https://github.com/user-attachments/assets/7f087c05-bc47-4de0-a75f-2c27bf6814ae" />
 
@@ -75,7 +78,7 @@ Google fonts
   
 ---
 
-### 🎨Paleta de Cores
+  ### 🎨Paleta de Cores
 
 | Cor | Hexadecimal | Preview |
 | :--- | :--- | :--- |
@@ -83,10 +86,10 @@ Google fonts
 | **Verde Musgo** | `#6A994E` | ![#6A994E](https://img.shields.io/badge/%20-6A994E?style=for-the-badge) |
 | **Verde Lima Suave** | `#A7C957` | ![#A7C957](https://img.shields.io/badge/%20-A7C957?style=for-the-badge) |
 | **Creme / Bege Claro** | `#F2E8CF` | ![#F2E8CF](https://img.shields.io/badge/%20-F2E8CF?style=for-the-badge) |
-<div align="center">
-  
+| **Marrom Escuro / Vinho** | `#512a27` | ![#512a27](https://img.shields.io/badge/%20-512a27?style=for-the-badge) |
+
 -----------------------------
 
 ### Documentação técnica
 
-dps v
+
