@@ -16,6 +16,11 @@ body {
   background-color: #ffffff;
 }
 
+.logo {
+  width: 150px;
+  height: auto;
+  position: inherit;
+}
 
 img {
   vertical-align: middle;
@@ -47,8 +52,8 @@ img {
 }
 
 
-/*dps por efeito 3d*/
-.img-comida{
+/* dps por efeito 3d */
+.img-comida {
   position: relative;
   max-width: 100%;
   height: auto;
@@ -58,12 +63,13 @@ img {
 
 /* Utilitários de Texto e Espaçamento */
 .text-center { text-align: center; }
-.texto-laranja { color: #f48c06; }
+.texto-laranja { color: #bc4749; }
 .bg-branco { background-color: #ffffff; }
 .bg-claro { background-color: #f8f9fa; }
 .mb-3 { margin-bottom: 1rem; }
 .mb-4 { margin-bottom: 1.5rem; }
 .my-3 { margin-top: 1rem; margin-bottom: 1rem; }
+
 
 /* Botões */
 .btn {
@@ -230,14 +236,14 @@ img {
   margin-bottom: 16px;
 }
 
-.hero-texto{
+.hero-texto {
   width: 100%;
   background-color: rgba(255, 255, 255, 0.6);
   padding: 20px;
 }
 
-
 .hero-subtitulo {
+  color: #386641;
   margin-bottom: 24px;
   font-size: 1.05rem;
 }
@@ -272,27 +278,48 @@ img {
   max-height: 480px;
 }
 
-/* Parceiros */
-.secao-parceiros {
-  padding: 30px 0;
-  background-color: #ffffff;
-}
-
-.texto-parceiros {
-  color: #6c757d;
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  font-weight: bold;
-  margin-bottom: 16px;
-}
-
-.img-parceiros {
-  max-height: 30px;
-}
-
 /* Seções Gerais */
 .secao {
   padding: 65px 0;
+}
+
+
+.secao.bg-branco {
+  height: 50vh;
+  width: 100%;
+  background-color: #6A994E;
+  margin-bottom: 30px;
+}
+
+.circulo1, .circulo2, .circulo3 {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  height: 300px;
+  border-radius: 50%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.circulo1 {
+  background-image: url("sobremesa1.png");
+  background-size: 100%;
+}
+
+.circulo2 {
+  background-image: url("sobremesa2.png");
+  background-size: 100%;
+}
+
+.circulo3 {
+  background-image: url("sobremesa3.png");
+  background-size: 100%;
+}
+
+.container-base {
+  display: flex;
+  justify-content: center;
+  gap: 300px;
 }
 
 .cabecalho-secao {
