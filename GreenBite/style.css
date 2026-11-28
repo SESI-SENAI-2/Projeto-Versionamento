@@ -1,5 +1,5 @@
 
-/* RESET E BASE */
+* RESET E BASE */
 
 * {
   box-sizing: border-box;
@@ -171,7 +171,8 @@ img {
   background-color: #4349c7;
 }
 
-/* Navbar */
+/* NAVBAR */
+
 .navbar {
   background-color: #6A994E;
   padding: 16px 0;
@@ -591,6 +592,7 @@ footer {
   color: #ffffff;
   font-size: 0.875rem;
 }
+
 /* RESPONSIVIDADE */
 
 @media (max-width: 991px) {
@@ -682,4 +684,120 @@ footer {
     gap: 25px;
   }
 
+}
+
+/* ================================= */
+/* NOVA SEÇÃO DE RECEITAS - GREENBITE */
+/* ================================= */
+
+.receitas-container {
+    margin-top: 80px;
+    padding-bottom: 50px;
+}
+
+.receitas-titulo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.receitas-titulo h2 {
+    color: #286b35;
+    font-size: 32px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.receitas-titulo p {
+    color: #666;
+    font-size: 16px;
+}
+
+.receitas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px;
+}
+
+.receita-card {
+    background-color: #fff;
+    border: 1px solid #d9dfd2;
+    padding: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+}
+
+.receita-card h3 {
+    background-color: #247337;
+    color: white;
+    text-align: center;
+    font-size: 17px;
+    padding: 13px 8px;
+    margin: -12px -12px 15px;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.receita-card > img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.receita-info {
+    padding: 12px 8px 5px;
+    color: #333;
+}
+
+.receita-info h4 {
+    color: #9b5656;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.receita-info ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.receita-info li {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.receita-detalhes {
+    background-color: #f3f5ed;
+    border: 1px solid #dce3d5;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+.receita-detalhes p {
+    font-size: 12px;
+    color: #426347;
+    margin: 4px 0;
+}
+
+/* RESPONSIVIDADE DAS RECEITAS */
+
+@media (max-width: 900px) {
+    .receitas-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .receitas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .receitas-titulo h2 {
+        font-size: 26px;
+    }
+
+    .receita-card > img {
+        height: 240px;
+    }
 }

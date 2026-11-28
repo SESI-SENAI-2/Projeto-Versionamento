@@ -1,125 +1,309 @@
+
 <!doctype html>
 <html lang="pt-br">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>GreenBite</title>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GreenBite</title>
 
-        <link href="style.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
 
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-        <link
-            href="https://fonts.googleapis.com/css2?family=Koh+Santepheap:wght@100;300;400;700;900&display=swap"
-            rel="stylesheet"
-        />
-    </head>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Koh+Santepheap:wght@100;300;400;700;900&display=swap"
+        rel="stylesheet"
+    />
+</head>
 
-    <body>
-        <nav class="navbar">
+<body>
+
+    <!-- MENU -->
+    <nav class="navbar">
         <div class="container-base navbar-container">
-          <a class="navbar-brand" href="#inicio">
-            <img style="width: 200px;"  class="logo" src="logo.png" alt="Logo GreenBite"/>
-          </a>
-          
-          <button class="navbar-toggler" id="btnMenu" type="button" aria-label="Abrir menu">
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-          </button>
+            <a class="navbar-brand" href="#inicio">
+                <img style="width: 200px;" class="logo" src="logo.png" alt="Logo GreenBite"/>
+            </a>
 
-          <div class="navbar-menu" id="menuNavegacao">
-            <ul class="navbar-nav">
-              <li class="nav-item"><a class="nav-link" href="#Comece Aqui">Comece Aqui</a></li>
-              <li class="nav-item"><a class="nav-link" href="#Receitas">Receitas</a></li>
-              <li class="nav-item"><a class="nav-link" href="#Blog">Blog</a></li>
-            </ul>
-          </div>
-        </div>
-      </nav>
-        <section id="Comece Aqui" class="bg-hero">
-            <div class="container-base container-inicio hero-grid">
-                <div class="hero-texto">
-                    <h1 class="hero-titulo">
-                        <span class="texto-laranja"> Sua Saúde, seu equilíbrio, sua melhor versão. </span>
-                    </h1>
+            <button class="navbar-toggler" id="btnMenu" type="button" aria-label="Abrir menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
 
-                    <p class="hero-subtitulo">Pesquise pelos ingredientes que você tem em casa.</p>
-                </div>
-
-                <div class="hero-imagem">
-                    <img src="comida.png" alt="Comida saudável" class="img-comida" />
-                </div>
+            <div class="navbar-menu" id="menuNavegacao">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#Comece Aqui">Comece Aqui</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Receitas">Receitas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#Blog">Blog</a></li>
+                </ul>
             </div>
-        </section>
+        </div>
+    </nav>
 
-        <section id="Receitas" class="secao bg-claro">
-            <div class="container-base">
-                <div class="cabecalho-secao">
-                    <h2 class="titulo-secao">Receitas saudáveis e deliciosas</h2>
+    <!-- INÍCIO -->
+    <section id="Comece Aqui" class="bg-hero">
+        <div class="container-base container-inicio hero-grid">
 
-                    <p class="subtitulo-secao">
-                        Receitas práticas e saborosas para toda a família, com ingredientes naturais que unem saúde,
-                        equilíbrio e muito sabor em cada refeição!
+            <div class="hero-texto">
+                <h1 class="hero-titulo">
+                    <span class="texto-laranja">
+                        Sua Saúde, seu equilíbrio, sua melhor versão.
+                    </span>
+                </h1>
+
+                <p class="hero-subtitulo">
+                    Pesquise pelos ingredientes que você tem em casa.
+                </p>
+            </div>
+
+            <div class="hero-imagem">
+                <img src="comida.png" alt="Comida saudável" class="img-comida" />
+            </div>
+
+        </div>
+    </section>
+
+    <!-- RECEITAS -->
+    <section id="Receitas" class="secao bg-claro">
+        <div class="container-base">
+
+            <div class="cabecalho-secao">
+                <h2 class="titulo-secao">Receitas saudáveis e deliciosas</h2>
+
+                <p class="subtitulo-secao">
+                    Receitas práticas e saborosas para toda a família, com ingredientes naturais que unem saúde,
+                    equilíbrio e muito sabor em cada refeição!
+                </p>
+            </div>
+
+            <!-- ORGANIZE SUA ALIMENTAÇÃO -->
+            <div class="alimentacao">
+                <div class="titulo-alimentacao">
+                    <h1>Organize sua alimentação</h1>
+                </div>
+
+                <div class="conteudo-alimentacao">
+                    <img src="mulher-com-salada.png" alt="Mulher com salada" />
+
+                    <p class="texto-alimentacao">
+                        Manter uma alimentação equilibrada é essencial para ter mais saúde, disposição e qualidade
+                        de vida. Pequenas mudanças na rotina podem fazer uma grande diferença, fortalecendo o
+                        organismo, melhorando o bem-estar e ajudando você a viver de forma mais saudável. Cuide de
+                        si, começando pelo que coloca no prato!
                     </p>
                 </div>
+            </div>
 
-                <div class="alimentacao">
-                    <div class="titulo-alimentacao">
-                        <h1>Organize sua alimentação</h1>
-                    </div>
+            <!-- LISTA DE RECEITAS -->
+            <div class="receitas-container">
 
-                    <div class="conteudo-alimentacao">
-                        <img src="mulher-com-salada.png" alt="Mulher com salada" />
+                <div class="receitas-titulo">
+                    <h2>Confira nossas receitas</h2>
+                    <p>Opções saudáveis, práticas e cheias de sabor!</p>
+                </div>
 
-                        <p class="texto-alimentacao">
-                            Manter uma alimentação equilibrada é essencial para ter mais saúde, disposição e qualidade
-                            de vida. Pequenas mudanças na rotina podem fazer uma grande diferença, fortalecendo o
-                            organismo, melhorando o bem-estar e ajudando você a viver de forma mais saudável. Cuide de
-                            si, começando pelo que coloca no prato!
-                        </p>
-                    </div>
+                <div class="receitas-grid">
+
+                    <!-- RECEITA 1 -->
+                    <article class="receita-card">
+                        <h3>Bolinho de laranja</h3>
+
+                        <img src="bolinho.png" alt="Bolinho de laranja" />
+
+                        <div class="receita-info">
+                            <h4>INGREDIENTES</h4>
+                            <ul>
+                                <li>Suco de 1 laranja espremido na hora  
+Raspinhas da casca da laranja  
+2 ovos orgânicos  
+2 colheres de sopa de farinha de trigo integral (20g) 
+1 colher de chá de fermento químico em pó</li>
+                                
+                            </ul>
+
+                            <div class="receita-detalhes">
+                                <p><strong>RENDIMENTO:</strong> 6 porções</p>
+                                <p><strong>PREPARO:</strong> 30 minutos</p>
+                                <p><strong>DIFICULDADE:</strong> Média</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- RECEITA 2 -->
+                    <article class="receita-card">
+                        <h3>Torta de batata</h3>
+
+                        <img src="reta.png" alt="Torta de batata" />
+
+                        <div class="receita-info">
+                            <h4>INGREDIENTES</h4>
+                            <ul>
+                                <li>1 abobrinha cortada em rodelas finas
+1 cebola picada
+2 colheres de cá de Vovó Pitada Natural
+2 colheres de chá de Sal com Alho-poró Pitada Natural</li>
+                                
+                            </ul>
+
+                            <div class="receita-detalhes">
+                                <p><strong>RENDIMENTO:</strong> 6 porções</p>
+                                <p><strong>PREPARO:</strong> 55 minutos</p>
+                                <p><strong>DIFICULDADE:</strong> Média</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- RECEITA 3 -->
+                    <article class="receita-card">
+                        <h3>Bruschetta na airfryer</h3>
+
+                        <img src="bruscreta.png" alt="Bruschetta na airfryer" />
+
+                        <div class="receita-info">
+                            <h4>INGREDIENTES</h4>
+                            <ul>
+                                <li>8 fatias de pão baguete
+2 tomates italianos
+1 colher de sopa de azeite de oliva extra virgem
+1 colher de chá de Italiano Pitada Natural
+1 colher de chá de Sal com Alho Pitada Natural</li>
+                                
+                            </ul>
+
+                            <div class="receita-detalhes">
+                                <p><strong>RENDIMENTO:</strong> 8 porções</p>
+                                <p><strong>PREPARO:</strong> 20 minutos</p>
+                                <p><strong>DIFICULDADE:</strong> Média</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- RECEITA 4 -->
+                    <article class="receita-card">
+                        <h3>Gratinado de repolho</h3>
+
+                        <img src="queju.png" alt="Gratinado de repolho" />
+
+                        <div class="receita-info">
+                            <h4>INGREDIENTES</h4>
+                            <ul>
+                                <li>1 repolho cortado em fatias de 2cm
+3 colheres de sopa de azeite de oliva extravirgem
+¼ colher de chá de Pimenta-do-reino Pitada Natural
+50g de queijo mussarela ralado
+</li>
+                                
+                            </ul>
+
+                            <div class="receita-detalhes">
+                                <p><strong>RENDIMENTO:</strong> 6 porções</p>
+                                <p><strong>PREPARO:</strong> 55 minutos</p>
+                                <p><strong>DIFICULDADE:</strong> Média</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- RECEITA 5 -->
+                    <article class="receita-card">
+                        <h3>Gratinado de beterraba</h3>
+
+                        <img src="quejutorrado.png" alt="Gratinado de beterraba" />
+
+                        <div class="receita-info">
+                            <h4>INGREDIENTES</h4>
+                            <ul>
+                                <li>
+2 batatas inglesas (500g)
+2 batatas doce laranja (500g)
+2 beterrabas (500g)
+1 cebola (180g)
+½ colher de sopa de Francês Pitada Natural
+½ colher de sopa de Sal com Alho Pitada Natural</li>
+                                
+                            </ul>
+
+                            <div class="receita-detalhes">
+                                <p><strong>RENDIMENTO:</strong> 6 porções</p>
+                                <p><strong>PREPARO:</strong> 55 minutos</p>
+                                <p><strong>DIFICULDADE:</strong> Média</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- RECEITA 6 -->
+                    <article class="receita-card">
+                        <h3>Pãozinho de lentilha rosa</h3>
+
+                        <img src="paozinho.png" alt="Pãozinho de lentilha rosa" />
+
+                        <div class="receita-info">
+                            <h4>INGREDIENTES</h4>
+                            <ul>
+                                <li>300g de Lentilha Rosa Pitada Natural
+30g de Psyllium Pitada Natural
+2 colheres de chá de fermento em pó
+3 colheres de sopa de azeite de oliva
+2 colheres de chá de Sal com Cebola & Salsa Pitada Natural
+1 colher de chá de Indiana Pitada Natural</li>
+                                
+                            </ul>
+
+                            <div class="receita-detalhes">
+                                <p><strong>RENDIMENTO:</strong> 12 porções</p>
+                                <p><strong>PREPARO:</strong> 40 minutos</p>
+                                <p><strong>DIFICULDADE:</strong> Média</p>
+                            </div>
+                        </div>
+                    </article>
+
                 </div>
             </div>
-        </section>
 
-        <section id="Blog" class="secao bg-branco">
-            <div class="container-base">
-                <div class="titulo-sobremesas">
-                    <h2>Conheça nossas sobremesas</h2>
+        </div>
+    </section>
 
-                    <p>Opções deliciosas para deixar sua alimentação ainda mais especial!</p>
-                </div>
+    <!-- BLOG / SOBREMESAS -->
+    <section id="Blog" class="secao bg-branco">
+        <div class="container-base">
 
-                <div class="container-circulos">
-                    <div class="circulo circulo1"></div>
-
-                    <div class="circulo circulo2"></div>
-
-                    <div class="circulo circulo3"></div>
-                </div>
+            <div class="titulo-sobremesas">
+                <h2>Conheça nossas sobremesas</h2>
+                <p>Opções deliciosas para deixar sua alimentação ainda mais especial!</p>
             </div>
-        </section>
 
-        <footer>
-            <div class="container-base text-center">
-                <div class="footer-logo">
-                    <img src="prato.png" alt="GreenBite" height="150" />
-                </div>
-
-                <div class="footer-links">
-                    <a href="#">Carreiras</a>
-                    <span class="divisor">|</span>
-                    <a href="#">Política de Privacidade</a>
-                    <span class="divisor">|</span>
-                    <a href="#">Termos e Condições</a>
-                </div>
-
-                <p class="footer-copy">© 2026 Class Technologies Inc.</p>
+            <div class="container-circulos">
+                <div class="circulo circulo1"></div>
+                <div class="circulo circulo2"></div>
+                <div class="circulo circulo3"></div>
             </div>
-        </footer>
 
-        <script src="script.js"></script>
-    </body>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="container-base text-center">
+
+            <div class="footer-logo">
+                <img src="prato.png" alt="GreenBite" height="150" />
+            </div>
+
+            <div class="footer-links">
+                <a href="#">Carreiras</a>
+                <span class="divisor">|</span>
+                <a href="#">Política de Privacidade</a>
+                <span class="divisor">|</span>
+                <a href="#">Termos e Condições</a>
+            </div>
+
+            <p class="footer-copy">© 2026 Class Technologies Inc.</p>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
 </html>
