@@ -1,4 +1,6 @@
-/* Reset e Base */
+
+/* RESET E BASE */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -16,14 +18,9 @@ body {
   background-color: #ffffff;
 }
 
-.logo {
-  width: 150px;
-  height: auto;
-  position: inherit;
-}
-
 img {
   vertical-align: middle;
+  max-width: 100%;
 }
 
 .w-100 {
@@ -34,7 +31,8 @@ img {
   border-radius: 16px;
 }
 
-/* Container Principal Colocar para o lado*/
+/* CONTAINER */
+
 .container-base {
   width: 100%;
   max-width: 80%;
@@ -51,27 +49,49 @@ img {
   background-size: cover;
 }
 
+/* IMAGEM COMIDA */
 
-/* dps por efeito 3d */
 .img-comida {
   position: relative;
   max-width: 100%;
   height: auto;
   left: 20%;
-  rotate: calc(20deg);
+  rotate: 20deg;
 }
 
-/* Utilitários de Texto e Espaçamento */
-.text-center { text-align: center; }
-.texto-laranja { color: #bc4749; }
-.bg-branco { background-color: #ffffff; }
-.bg-claro { background-color: #f8f9fa; }
-.mb-3 { margin-bottom: 1rem; }
-.mb-4 { margin-bottom: 1.5rem; }
-.my-3 { margin-top: 1rem; margin-bottom: 1rem; }
+/* UTILITÁRIOS */
 
+.text-center {
+  text-align: center;
+}
 
-/* Botões */
+.texto-laranja {
+  color: #bc4749;
+}
+
+.bg-branco {
+  background-color: #ffffff;
+}
+
+.bg-claro {
+  background-color: #f8f9fa;
+}
+
+.mb-3 {
+  margin-bottom: 1rem;
+}
+
+.mb-4 {
+  margin-bottom: 1.5rem;
+}
+
+.my-3 {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* BOTÕES */
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -214,7 +234,8 @@ img {
   gap: 10px;
 }
 
-/* Seção Hero */
+/* HERO */
+
 .bg-hero {
   background-color: #fff9f2;
   padding: 50px 0 60px 0;
@@ -232,7 +253,6 @@ img {
   font-weight: bold;
   line-height: 1.2;
   color: #6A994E;
-  opacity: 1.0;
   margin-bottom: 16px;
 }
 
@@ -243,31 +263,8 @@ img {
 }
 
 .hero-subtitulo {
-  color: #386641;
   margin-bottom: 24px;
   font-size: 1.05rem;
-}
-
-.hero-botoes {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 16px;
-}
-
-.btn-video {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  text-decoration: none;
-  color: #212529;
-  font-weight: bold;
-}
-
-.icone-play {
-  width: 32px;
-  height: 32px;
-  color: #0dcaf0;
 }
 
 .hero-imagem {
@@ -278,48 +275,10 @@ img {
   max-height: 480px;
 }
 
-/* Seções Gerais */
+/* SEÇÕES */
+
 .secao {
   padding: 65px 0;
-}
-
-
-.secao.bg-branco {
-  height: 50vh;
-  width: 100%;
-  background-color: #6A994E;
-  margin-bottom: 30px;
-}
-
-.circulo1, .circulo2, .circulo3 {
-  display: flex;
-  flex-direction: column;
-  width: 50%;
-  height: 300px;
-  border-radius: 50%;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-.circulo1 {
-  background-image: url("sobremesa1.png");
-  background-size: 100%;
-}
-
-.circulo2 {
-  background-image: url("sobremesa2.png");
-  background-size: 100%;
-}
-
-.circulo3 {
-  background-image: url("sobremesa3.png");
-  background-size: 100%;
-}
-
-.container-base {
-  display: flex;
-  justify-content: center;
-  gap: 300px;
 }
 
 .cabecalho-secao {
@@ -329,10 +288,6 @@ img {
   margin: 0 auto 48px auto;
 }
 
-.cabecalho-secao.largura-maior {
-  max-width: 650px;
-}
-
 .subtitulo-secao {
   font-size: 1.2rem;
   margin-bottom: 24px;
@@ -340,19 +295,106 @@ img {
 }
 
 .titulo-secao {
-  font-size: 2rem;
   font-weight: bold;
   color: #6A994E;
   margin-bottom: 12px;
-  line-height: 1.3;
-
 }
 
-.titulo-secao.alinhar-esquerda {
-  text-align: left;
+/* ALIMENTAÇÃO */
+
+.titulo-alimentacao {
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+  padding: 20px;
 }
 
-/* Cards de Recursos */
+.titulo-alimentacao h1 {
+  color: #BC4749;
+  font-size: 2.2rem;
+  text-align: center;
+}
+
+.conteudo-alimentacao {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  gap: 20px;
+}
+
+.conteudo-alimentacao img {
+  width: 55%;
+  height: auto;
+  object-fit: contain;
+}
+
+.texto-alimentacao {
+  font-size: 1.5rem;
+}
+
+/* ================================= */
+/* SEÇÃO DAS SOBREMESAS - CORRIGIDA */
+/* ================================= */
+
+.secao.bg-branco {
+  width: 100%;
+  min-height: 450px;
+  background-color: #6A994E;
+  padding: 55px 0;
+  margin-bottom: 30px;
+}
+
+.titulo-sobremesas {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #ffffff;
+}
+
+.titulo-sobremesas h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.titulo-sobremesas p {
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+/* ORGANIZAÇÃO DOS CÍRCULOS */
+
+.container-circulos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+/* FORMATO DOS CÍRCULOS */
+
+.circulo {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.circulo1 {
+  background-image: url("sobremesa1.png");
+}
+
+.circulo2 {
+  background-image: url("sobremesa2.png");
+}
+
+.circulo3 {
+  background-image: url("sobremesa3.png");
+}
+
 .grid-recursos {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -379,9 +421,17 @@ img {
   margin: -50px auto 20px auto;
 }
 
-.bg-azul-roxo { background-color: #5b72ee; }
-.bg-laranja { background-color: #f48c06; }
-.bg-azul-claro { background-color: #29b6f6; }
+.bg-azul-roxo {
+  background-color: #5b72ee;
+}
+
+.bg-laranja {
+  background-color: #f48c06;
+}
+
+.bg-azul-claro {
+  background-color: #29b6f6;
+}
 
 .card-titulo {
   font-size: 1.2rem;
@@ -395,7 +445,8 @@ img {
   color: #6c757d;
 }
 
-/* Seção Sobre Nós */
+/* SOBRE NÓS */
+
 .grid-sobre {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -432,7 +483,8 @@ img {
   margin-bottom: 8px;
 }
 
-/* Funcionalidades */
+/* FUNCIONALIDADES */
+
 .grid-duas-colunas {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -458,11 +510,20 @@ img {
   margin-top: 3px;
 }
 
-.cor-azul { color: #0d6efd; }
-.cor-amarelo { color: #ffc107; }
-.cor-ciano { color: #0dcaf0; }
+.cor-azul {
+  color: #0d6efd;
+}
 
-/* Depoimentos */
+.cor-amarelo {
+  color: #ffc107;
+}
+
+.cor-ciano {
+  color: #0dcaf0;
+}
+
+/* DEPOIMENTOS */
+
 .grid-depoimentos {
   display: grid;
   grid-template-columns: 5fr 7fr;
@@ -481,6 +542,8 @@ img {
 .img-depoimento {
   max-height: 420px;
 }
+
+/* RODAPÉ */
 
 footer {
   background-color: #512a27;
@@ -528,9 +591,10 @@ footer {
   color: #ffffff;
   font-size: 0.875rem;
 }
+/* RESPONSIVIDADE */
 
-/* Responsividade (Tablets e Celulares) */
 @media (max-width: 991px) {
+
   .navbar-toggler {
     display: flex;
   }
@@ -563,9 +627,35 @@ footer {
   .hero-titulo {
     font-size: 2.2rem;
   }
+
+  .img-comida {
+    left: 0;
+  }
+
+  .conteudo-alimentacao {
+    flex-direction: column;
+  }
+
+  .conteudo-alimentacao img {
+    width: 80%;
+  }
+
+  .texto-alimentacao {
+    font-size: 1.2rem;
+  }
+
+  .container-circulos {
+    gap: 30px;
+  }
+
 }
 
 @media (max-width: 767px) {
+
+  .container-base {
+    max-width: 95%;
+  }
+
   .grid-recursos,
   .grid-sobre {
     grid-template-columns: 1fr;
@@ -578,4 +668,18 @@ footer {
   .form-newsletter {
     flex-direction: column;
   }
+
+  .titulo-sobremesas h2 {
+    font-size: 1.5rem;
+  }
+
+  .circulo {
+    width: 180px;
+    height: 180px;
+  }
+
+  .container-circulos {
+    gap: 25px;
+  }
+
 }
