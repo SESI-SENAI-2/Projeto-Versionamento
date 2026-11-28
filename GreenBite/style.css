@@ -456,7 +456,7 @@ img {
 }
 
 footer {
-  background-color: #6A994E;
+  background-color: #512a27;
   color: #fff;
   padding: 50px 0 20px 0;
 }
@@ -470,39 +470,12 @@ footer {
 }
 
 .divisor {
-  color: #6c757d;
+  color: #ffffff;
 }
 
 .footer-titulo {
   font-weight: bold;
   margin-bottom: 16px;
-}
-
-.form-newsletter {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-  max-width: 450px;
-  margin: 0 auto 24px auto;
-}
-
-.input-email {
-  flex: 1;
-  background-color: rgba(255, 255, 255, 0.1);
-  border: 1px solid #4f5168;
-  border-radius: 25px;
-  color: #fff;
-  padding: 10px 20px;
-  font-size: 1rem;
-  outline: none;
-}
-
-.input-email::placeholder {
-  color: #a0a0a0;
-}
-
-.input-email:focus {
-  background-color: rgba(255, 255, 255, 0.2);
 }
 
 .footer-links {
@@ -516,7 +489,7 @@ footer {
 
 .footer-links a {
   text-decoration: none;
-  color: #a0a0a0;
+  color: #ffffff;
   transition: color 0.2s;
 }
 
@@ -525,7 +498,7 @@ footer {
 }
 
 .footer-copy {
-  color: #a0a0a0;
+  color: #ffffff;
   font-size: 0.875rem;
 }
 
