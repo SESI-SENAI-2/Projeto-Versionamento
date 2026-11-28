@@ -68,8 +68,7 @@ Para dar funcionalidade ao site, com botões interativos e portabilidade para di
 ### Identidade visual
 Foram utilizadas bastantes imagens de elementos naturais, de acordo com o tema de alimentação saudável. 
 ### Logo
-
-<img width="1600" height="1600" alt="image" src="https://github.com/user-attachments/assets/33a5b705-2915-4d8e-bb88-9ee942b1bdfe" />
+<img width="398" height="154" alt="logo-Photoroom" src="https://github.com/user-attachments/assets/7f087c05-bc47-4de0-a75f-2c27bf6814ae" />
 
 ### Fonte
 Google fonts
